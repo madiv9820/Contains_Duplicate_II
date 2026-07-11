@@ -1,0 +1,92 @@
+[
+    {
+        "title": "👯 Nearby Duplicate Found",
+        "input": {
+            "nums": [1, 2, 3, 1],
+            "k": 3
+        },
+        "output": true,
+        "description": "✨ Duplicate `1` appears again within 3 steps."
+    },
+    {
+        "title": "🎯 Immediate Neighbor Duplicate",
+        "input": {
+            "nums": [1, 0, 1, 1],
+            "k": 1
+        },
+        "output": true,
+        "description": "⚡ Duplicate `1`s are right next to each other."
+    },
+    {
+        "title": "🚫 Duplicate Too Far Away",
+        "input": {
+            "nums": [1, 2, 3, 1, 2, 3],
+            "k": 2
+        },
+        "output": false,
+        "description": "📏 Every duplicate is farther than the allowed distance."
+    },
+    {
+        "title": "🌟 All Unique Elements",
+        "input": {
+            "nums": [5, 8, 2, 9, 7],
+            "k": 3
+        },
+        "output": false,
+        "description": "🎲 No duplicates exist in the array."
+    },
+    {
+        "title": "🔄 Same Number Everywhere",
+        "input": {
+            "nums": [4, 4, 4, 4],
+            "k": 1
+        },
+        "output": true,
+        "description": "🎉 Consecutive duplicates satisfy the distance rule."
+    },
+    {
+        "title": "🎈 Single Element",
+        "input": {
+            "nums": [42],
+            "k": 5
+        },
+        "output": false,
+        "description": "🧩 One element can't form a duplicate pair."
+    },
+    {
+        "title": "📦 Empty Array",
+        "input": {
+            "nums": [],
+            "k": 2
+        },
+        "output": false,
+        "description": "🪹 An empty array has no duplicates."
+    },
+    {
+        "title": "🎯 Exact Distance Match",
+        "input": {
+            "nums": [7, 1, 2, 7],
+            "k": 3
+        },
+        "output": true,
+        "description": "📌 Duplicate `7` appears exactly 3 steps apart."
+    },
+    {
+        "title": "❄️ Negative Numbers",
+        "input": {
+            "nums": [-1, -2, -3, -1],
+            "k": 3
+        },
+        "output": true,
+        "description": "🧊 Negative values follow the same duplicate rule."
+    },
+    {
+        "title": "🚧 Zero Distance Limit",
+        "input": {
+            "nums": [1, 1],
+            "k": 0
+        },
+        "output": false,
+        "description": "⛔ Distinct indices can never be 0 steps apart."
+    }
+]
